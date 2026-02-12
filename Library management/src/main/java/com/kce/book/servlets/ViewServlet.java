@@ -27,7 +27,7 @@ public class ViewServlet extends HttpServlet {
 		HttpSession session=request.getSession();
 		BookBean b=(BookBean)session.getAttribute("book");
 		out.print("<html><body>");
-		out.print("<h3>Book Information</h3>");
+		out.print("<h3>Book Info</h3>");
 		out.print("Book Title:"+b.getBookName());
 		out.print("<br><br>Author Name:"+b.getAuthor().getAuthorName());
 		out.print("<br><br>Author Contact:"+b.getAuthor().getContactNo());
